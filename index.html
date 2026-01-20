@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bro Core | Official Site</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&family=Teko:wght@300;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+
+    <div id="preloader">
+        <div class="preloader-content">
+            <h1 class="preloader-logo" data-text="BRO CORE">BRO CORE</h1>
+            <div class="load-bar-container"><div class="load-bar"></div></div>
+            <p class="status">INITIALIZING SYSTEM...</p>
+        </div>
+    </div>
+
+    <div class="noise-overlay"></div>
+    <div class="bg-overlay"></div>
+
+    <a href="https://instagram.com/bro__core" target="_blank" class="native-insta-fab">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+        <span>FOLLOW THE CORE</span>
+    </a>
+
+    <section id="main-page">
+        <header class="hero">
+            <h1 class="glitch-logo">BRO CORE</h1>
+            <p class="tagline">EST. 2025 // BEYOND THE LIMIT</p>
+        </header>
+        <div class="about-section">
+            <h2>THE COLLECTIVE</h2>
+            <p>A high-energy creative squad pushing the boundaries of visuals, dance, and digital art.</p>
+            <button id="show-members-btn">ENTER THE CORE</button>
+        </div>
+    </section>
+
+    <section id="members-page">
+        <div class="header-mini">
+            <button id="back-to-main">← BACK</button>
+            <h1>CORE <span class="orange">MEMBERS</span></h1>
+        </div>
+
+        <main class="card-grid">
+            <div class="member-card" data-insta="akash.m_g" data-bio="The visionary leader. Orchestrating the synchronization of the collective.">
+                <div class="card-inner">
+                    <div class="image-box"><img src="assets/mg.jpg" alt="Akash MG"></div>
+                    <div class="info"><h2 class="name">AKASH MG</h2><p class="role">LEADER</p></div>
+                </div>
+            </div>
+
+            <div class="member-card" data-insta="ft__akashhhh" data-bio="Master of rhythm and pace. Defining the visual language of Bro Core through high-end editing.">
+                <div class="card-inner">
+                    <div class="image-box"><img src="assets/akash.jpg" alt="Akash U Naik"></div>
+                    <div class="info"><h2 class="name">AKASH U NAIK</h2><p class="role">EDITOR</p></div>
+                </div>
+            </div>
+
+            <div class="member-card" data-insta="ankixthraj" data-bio="The eye behind the lens. Ankith captures the raw energy of the core, turning performance into powerful cinematography.">
+                <div class="card-inner">
+                    <div class="image-box"><img src="assets/ankithraj.JPG" alt="Ankith Raj"></div>
+                    <div class="info"><h2 class="name">ANKITH RAJ</h2><p class="role videographer">VIDEOGRAPHER</p></div>
+                </div>
+            </div>
+
+            <div class="member-card" data-insta="" data-bio="Fluid movement and explosive energy. Bringing professional grace to every project.">
+                <div class="card-inner">
+                    <div class="image-box"><img src="assets/ananya.jpg" alt="Ananya HC"></div>
+                    <div class="info"><h2 class="name">ANANYA HC</h2><p class="role">DANCER</p></div>
+                </div>
+            </div>
+
+            <div class="member-card" data-insta="" data-bio="Powerhouse performer specializing in urban contemporary dance styles.">
+                <div class="card-inner">
+                    <div class="image-box"><img src="assets/anushka.jpg" alt="Anushka"></div>
+                    <div class="info"><h2 class="name">ANUSHKA</h2><p class="role">DANCER</p></div>
+                </div>
+            </div>
+
+            <div class="member-card" data-insta="akashajith24" data-bio="Multifaceted talent. Bridging production and performance effortlessly.">
+                <div class="card-inner">
+                    <div class="image-box"><img src="assets/akash s.jpg" alt="Akash S"></div>
+                    <div class="info"><h2 class="name">AKASH S</h2><p class="role">ALL ROUNDER</p></div>
+                </div>
+            </div>
+
+            <div class="member-card" data-insta="itss_akshay____" data-bio="Technical precision and creative flair. The squad's high-octane engine.">
+                <div class="card-inner">
+                    <div class="image-box"><img src="assets/akshay.jpg" alt="Akshay"></div>
+                    <div class="info"><h2 class="name">AKSHAY</h2><p class="role">ALL ROUNDER</p></div>
+                </div>
+            </div>
+        </main>
+    </section>
+
+    <div id="member-modal">
+        <div class="modal-bg"></div>
+        <div class="modal-content">
+            <button id="close-modal">CLOSE [X]</button>
+            <div class="modal-layout">
+                <div class="modal-image"></div>
+                <div class="modal-text">
+                    <h3 class="modal-role">ROLE</h3>
+                    <h2 class="modal-name">NAME</h2>
+                    <div class="divider"></div>
+                    <p class="modal-description"></p>
+                    <a href="#" target="_blank" id="modal-insta-link" class="insta-action-btn">INSTAGRAM PROFILE</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
